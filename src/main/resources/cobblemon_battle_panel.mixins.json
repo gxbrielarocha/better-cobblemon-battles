@@ -1,0 +1,23 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "net.battlepanel.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [],
+  "client": [
+    "BattleMessageHandlerMixin",
+    "BattleEndHandlerMixin",
+    "BattleGUIMixin",
+    "BattleHintMixin",
+    "BattleMessagePaneMixin",
+    "BattleHealthChangeHandlerMixin",
+    "BattleSwitchHandlerMixin",
+    "BattleInitializeHandlerMixin",
+    "BattleOverlayMixin",
+    "MouseScrollMixin",
+    "BattleMoveSelectionMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

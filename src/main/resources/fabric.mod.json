@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "id": "cobblemon_battle_panel",
+  "version": "${version}",
+  "name": "Better Cobblemon Battles",
+  "description": "A clean battle panel for Cobblemon: damage ranges, field conditions, stat boosts, a manual damage calculator and a recap after player battles. Estimates switch off by themselves against other players.",
+  "authors": [],
+  "contributors": [
+    "Shrek3294 (DeltaCalc, MIT)",
+    "sveniik (Cobblemon Extended Battle UI, MIT)"
+  ],
+  "license": "MIT",
+  "icon": "assets/cobblemon_battle_panel/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "client": [
+      {
+        "adapter": "kotlin",
+        "value": "net.battlepanel.BattlePanelClient"
+      }
+    ],
+    "main": [
+      {
+        "adapter": "kotlin",
+        "value": "net.battlepanel.BattlePanelMod"
+      }
+    ],
+    "modmenu": [
+      {
+        "adapter": "kotlin",
+        "value": "net.battlepanel.ModMenuIntegration"
+      }
+    ]
+  },
+  "mixins": [
+    "cobblemon_battle_panel.mixins.json"
+  ],
+  "accessWidener": "cobblemon_battle_panel.accesswidener",
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "fabric-api": "*",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-language-kotlin": ">=1.12.0",
+    "cobblemon": ">=1.8.0"
+  },
+  "breaks": {
+    "cobblemonextendedbattleui": "*"
+  },
+  "suggests": {
+    "modmenu": "*",
+    "cloth-config": "*"
+  },
+  "custom": {
+    "modmenu": {
+      "update_checker": false
+    }
+  }
+}
